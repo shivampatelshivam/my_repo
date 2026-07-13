@@ -1,0 +1,14 @@
+pyspark==3.5.1
+requests==2.32.3
+python-dotenv==1.0.1
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.1
+shap==0.46.0
+pyyaml==6.0.2
+matplotlib==3.9.1
+seaborn==0.13.2
+pytest==8.3.2
+delta-spark==3.2.0
+yfinance==0.2.43
+tenacity==9.0.0

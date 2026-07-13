@@ -1,0 +1,37 @@
+# Global pipeline configuration
+
+data_lake:
+  root: "./data"
+  bronze_path: "./data/bronze"
+  silver_path: "./data/silver"
+  gold_path: "./data/gold"
+
+apis:
+  companies_house:
+    base_url: "https://api.company-information.service.gov.uk"
+    requests_per_5_min: 600     # Companies House public API rate limit
+  yahoo_finance:
+    history_period: "2y"        # how much price history to pull per run
+    history_interval: "1d"
+
+spark:
+  app_name: "CorporateDataLakehousePipeline"
+  master: "local[*]"
+  shuffle_partitions: 8
+
+anomaly_detection:
+  method: "isolation_forest"
+  contamination: 0.08
+
+risk_scoring:
+  model: "gradient_boosting"
+  test_size: 0.2
+  random_state: 42
+
+explainability:
+  method: "shap"
+  max_display_features: 10
+
+run:
+  companies_config: "./config/companies.yaml"
+  weeks_of_history: 14

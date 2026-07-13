@@ -1,0 +1,37 @@
+# List of the 8 companies tracked by the pipeline.
+# company_number = UK Companies House registration number
+# ticker = Yahoo Finance ticker symbol
+# Replace / extend this list with the exact companies your project targets.
+
+companies:
+  - name: "Tesco PLC"
+    company_number: "00445790"
+    ticker: "TSCO.L"
+
+  - name: "Unilever PLC"
+    company_number: "00041424"
+    ticker: "ULVR.L"
+
+  - name: "BP p.l.c."
+    company_number: "00102498"
+    ticker: "BP.L"
+
+  - name: "GlaxoSmithKline plc"
+    company_number: "03888792"
+    ticker: "GSK.L"
+
+  - name: "Vodafone Group Plc"
+    company_number: "01833679"
+    ticker: "VOD.L"
+
+  - name: "Barclays PLC"
+    company_number: "00048839"
+    ticker: "BARC.L"
+
+  - name: "Rolls-Royce Holdings plc"
+    company_number: "07524813"
+    ticker: "RR.L"
+
+  - name: "Marks and Spencer Group plc"
+    company_number: "00214436"
+    ticker: "MKS.L"
